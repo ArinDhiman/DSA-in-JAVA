@@ -136,6 +136,7 @@ Happy Coding! 🚀
 | [1029-two-city-scheduling](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1029-two-city-scheduling) |
 | [1046-last-stone-weight](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1046-last-stone-weight) |
 | [1512-number-of-good-pairs](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1512-number-of-good-pairs) |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2965-find-missing-and-repeated-values](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/2965-find-missing-and-repeated-values) |
@@ -452,10 +453,12 @@ Happy Coding! 🚀
 | ------- |
 | [0200-number-of-islands](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
 ## Quicksort
 |  |
 | ------- |
@@ -559,4 +562,20 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1143-longest-common-subsequence) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ArinDhiman/DSA-in-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
